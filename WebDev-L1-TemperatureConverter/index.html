@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter | PS.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="https://sawanpar27.github.io/PARSOYA-SAWAN-PORTFOLIO/" target="_blank" rel="noopener noreferrer" class="brand-logo">PS.</a>
+      <span class="header-title">Temperature Converter</span>
+      <span class="task-badge">Level 1 &middot; Task 3</span>
+    </div>
+  </header>
+
+  <!-- main -->
+  <main class="main-wrapper">
+    <!-- converter -->
+    <section class="converter-card">
+      <div class="card-head">
+        <h1>Temperature Converter</h1>
+        <p class="subtitle">Convert temperatures instantly between Celsius, Fahrenheit, and Kelvin.</p>
+      </div>
+
+      <form id="converterForm" novalidate>
+        <div class="input-group">
+          <label for="tempInput">Enter Temperature</label>
+          <input type="text" id="tempInput" placeholder="e.g., 25 or -40" inputmode="decimal" autocomplete="off">
+          <p id="errorMsg" class="error-msg"></p>
+        </div>
+
+        <div class="unit-group">
+          <span class="group-label">Input Unit</span>
+          <div class="unit-options">
+            <label class="unit-option">
+              <input type="radio" name="unit" value="C" checked>
+              <span>Celsius (&deg;C)</span>
+            </label>
+            <label class="unit-option">
+              <input type="radio" name="unit" value="F">
+              <span>Fahrenheit (&deg;F)</span>
+            </label>
+            <label class="unit-option">
+              <input type="radio" name="unit" value="K">
+              <span>Kelvin (K)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="action-buttons">
+          <button type="submit" id="convertBtn" class="btn btn-primary">Convert</button>
+          <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <!-- results -->
+      <div id="resultsArea" class="results-area">
+        <div class="results-header">
+          <span class="results-label">Converted Values</span>
+          <span id="statusBadge" class="status-badge">Ready</span>
+        </div>
+
+        <div class="results-grid">
+          <div class="result-box">
+            <span class="result-unit">Celsius (&deg;C)</span>
+            <strong id="celsiusVal" class="result-value">--</strong>
+          </div>
+          <div class="result-box">
+            <span class="result-unit">Fahrenheit (&deg;F)</span>
+            <strong id="fahrenheitVal" class="result-value">--</strong>
+          </div>
+          <div class="result-box">
+            <span class="result-unit">Kelvin (K)</span>
+            <strong id="kelvinVal" class="result-value">--</strong>
+          </div>
+        </div>
+
+        <p id="formulaLine" class="formula-line">Enter a temperature above to view the conversion formula.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Parsoya Sawan J. &middot; <a href="https://sawanpar27.github.io/PARSOYA-SAWAN-PORTFOLIO/" target="_blank" rel="noopener noreferrer">PS. Portfolio</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
